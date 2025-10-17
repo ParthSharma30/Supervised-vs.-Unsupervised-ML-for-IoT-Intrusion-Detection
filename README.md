@@ -1,5 +1,10 @@
 # Advanced Intrusion Detection System for IoT Networks
 
+A project by:  
+Ansh Kumar (22BCT0026)  
+Parth Sharma (22BCT0282)  
+Gaurav Soni (22BCT0379)
+
 ## Project Overview
 This project implements a sophisticated Intrusion Detection System (IDS) for IoT and network security using cutting-edge machine learning techniques. Our system utilizes an ensemble-based approach called LCCDE (Leader Class and Confidence Decision Ensemble) to effectively detect various types of cyber attacks including DDoS, network infiltration, web attacks, and other network intrusions.
 
@@ -13,11 +18,11 @@ This project implements a sophisticated Intrusion Detection System (IDS) for IoT
 ## Technical Implementation
 
 ### Core Components
-1. **Ensemble Learning Framework**
-   - Combines XGBoost, LightGBM, and CatBoost algorithms
-   - Intelligent model selection based on attack patterns
-   - Confidence-weighted decision making
-   - Automated hyperparameter optimization
+1. **Multiple Implementation Approaches**
+   - Decision-Based Ensemble Framework
+   - Multi-Tiered Hybrid IDS
+   - Tree-based Intelligent IDS
+   - Comprehensive analysis and comparison of approaches
 
 2. **Detection Capabilities**
    - DDoS attack detection
@@ -26,18 +31,21 @@ This project implements a sophisticated Intrusion Detection System (IDS) for IoT
    - Port scanning detection
    - Botnet activity monitoring
 
-### Dataset
-We use the CICIDS2017 dataset, a comprehensive network traffic dataset that includes:
-- Normal network traffic patterns
-- Various attack scenarios
-- Real-world network conditions
-- Labeled data for supervised learning
+### Datasets
+We use multiple datasets including:
+- CICIDS2017 dataset samples
+- IoT 2020 dataset sample
+- Comprehensive network traffic data that includes:
+  - Normal network traffic patterns
+  - Various attack scenarios
+  - Real-world network conditions
+  - Labeled data for supervised learning
 
 ## Requirements
 
 ### Software Dependencies
 - Python 3.6+
-- Key Libraries:
+- Required Python packages:
   ```
   scikit-learn>=0.24.2
   xgboost>=1.4.2
@@ -45,6 +53,10 @@ We use the CICIDS2017 dataset, a comprehensive network traffic dataset that incl
   catboost>=1.0.0
   pandas>=1.3.0
   numpy>=1.19.5
+  jupyter>=1.0.0
+  matplotlib>=3.4.3
+  seaborn>=0.11.2
+  scikit-optimize>=0.9.0
   ```
 
 ### Hardware Recommendations
@@ -52,37 +64,66 @@ We use the CICIDS2017 dataset, a comprehensive network traffic dataset that incl
 - Multi-core processor (recommended for ensemble training)
 - 5GB free disk space for datasets and models
 
+## Implementation Files
+
+1. **Jupyter Notebooks**
+   - `Decision-Based Ensemble Framework for ID in IOV.ipynb`
+   - `Multi-Tiered Hybrid IDS for IOV.ipynb`
+   - `Tree-based Intelligent IDS for IOV.ipynb`
+
+2. **Analysis and Documentation**
+   - `complete_ids_analysis.md`
+   - `project_explanation.md`
+
+3. **Data**
+   - Located in the `data/` directory
+   - Various dataset samples for different testing scenarios
+
 ## Setup and Usage
 
-1. **Environment Setup**
-```bash
-# Create and activate virtual environment
-python -m venv ids_env
-source ids_env/bin/activate  # Linux/Mac
-# or
-ids_env\\Scripts\\activate  # Windows
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/ParthSharma30/Supervised-vs.-Unsupervised-ML-for-IoT-Intrusion-Detection.git
+   cd Supervised-vs.-Unsupervised-ML-for-IoT-Intrusion-Detection
+   ```
 
-# Install required packages
-pip install -r requirements.txt
-```
+2. **Set Up Python Environment**
+   ```bash
+   # Create and activate virtual environment
+   python -m venv ids_env
+   
+   # Activate the environment
+   # On Windows:
+   .\ids_env\Scripts\activate
+   
+   # On Linux/Mac:
+   source ids_env/bin/activate
+   
+   # Install required packages
+   pip install -r requirements.txt
+   ```
 
-2. **Running the IDS**
-```python
-jupyter notebook LCCDE_IDS_GlobeCom22.ipynb
-```
+3. **Run the Notebooks**
+   ```bash
+   jupyter notebook
+   ```
+   Then open any of the following notebooks:
+   - `Decision-Based Ensemble Framework for ID in IOV.ipynb`
+   - `Multi-Tiered Hybrid IDS for IOV.ipynb`
+   - `Tree-based Intelligent IDS for IOV.ipynb`
 
-3. **Using the System**
-- The notebook contains step-by-step implementation
-- Data preprocessing and feature engineering sections
-- Model training and evaluation
-- Real-time prediction capabilities
+4. **Explore the Analysis**
+   - Check `complete_ids_analysis.md` for detailed performance analysis
+   - Read `project_explanation.md` for project methodology and approach
 
 ## Results and Performance
 Our implementation achieves:
-- 99.5%+ accuracy in attack detection
-- Low false positive rate (<0.1%)
+- High accuracy in attack detection
+- Low false positive rate
 - Fast processing speed (suitable for real-time detection)
 - Efficient resource utilization
+
+Detailed analysis and results can be found in the `complete_ids_analysis.md` file.
 
 ## Future Improvements
 - Integration with network monitoring tools
